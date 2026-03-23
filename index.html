@@ -1,0 +1,174 @@
+<html>
+
+<head>
+    <base href="/">
+    <meta charset="UTF-8">
+
+    <title>PhishGuard AI</title>
+
+
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <!-- iOS specific meta tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="shieldmail">
+
+
+    <!-- Default iOS icons -->
+    <link rel="apple-touch-icon" sizes="57x57" href="/icons/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/icons/apple-touch-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/icons/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/icons/apple-touch-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/icons/apple-touch-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/icons/apple-touch-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/icons/apple-touch-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/icons/apple-touch-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon-180x180.png">
+
+    <!-- Default Favicon -->
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="/icons/favicon-32x32.jpg">
+    <link rel="icon" type="image/jpeg" sizes="16x16" href="/icons/favicon-16x16.jpg">
+
+
+    <!-- Theme color -->
+    <meta name="theme-color" content="#2c3e50">
+
+    <!-- Inset so UI elements do not overlap with the actual status bar -->
+    <style>
+        body {
+            min-height: calc(100% + env(safe-area-inset-top));
+            padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+        }
+
+        .loading-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+
+        .app-logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            object-fit: contain;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .loading-text {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 18px;
+            color: #333;
+            margin-top: 16px;
+        }
+
+        .loading-spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+    <script
+        src="https://storage.googleapis.com/dreamflow-prod.appspot.com/users/H4xyABRxzjfDd17NhAVZlckXGEv2/88e57e8e-ce8f-4c67-aea0-24216b55a0da-5Bx4qh1OxzckRA5nEBWt/build/web/2026-03-23T17-53-34_083616Z/main.dart.js"></script>
+    <meta name="generator" content="Flutter">
+    <meta flt-viewport="" name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta id="flutterweb-theme" name="theme-color" content="#000000">
+</head>
+
+<body flt-embedding="full-page" flt-renderer="canvaskit" flt-build-mode="release" spellcheck="false"
+    style="position: fixed; inset: 0px; overflow: hidden; padding: 0px; margin: 0px; user-select: none; touch-action: none;">
+    <flt-semantics-placeholder role="button" aria-live="polite" tabindex="0" aria-label="Enable accessibility"
+        style="position: absolute; left: -1px; top: -1px; width: 1px; height: 1px;"></flt-semantics-placeholder>
+    <div class="loading-container">
+
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Loading shieldmail...</div>
+    </div>
+
+    <script>
+        var script = document.createElement('script');
+        script.onload = function () { };
+        script.src = 'https://storage.googleapis.com/dreamflow-prod.appspot.com/users/H4xyABRxzjfDd17NhAVZlckXGEv2/88e57e8e-ce8f-4c67-aea0-24216b55a0da-5Bx4qh1OxzckRA5nEBWt/build/web/2026-03-23T17-53-34_083616Z/main.dart.js';
+        document.head.appendChild(script);
+    </script>
+
+    <flt-announcement-host><flt-announcement-polite aria-live="polite"
+            style="position: fixed; overflow: hidden; transform: translate(-99999px, -99999px); width: 1px; height: 1px;"></flt-announcement-polite><flt-announcement-assertive
+            aria-live="assertive"
+            style="position: fixed; overflow: hidden; transform: translate(-99999px, -99999px); width: 1px; height: 1px;"></flt-announcement-assertive></flt-announcement-host><flutter-view
+        flt-view-id="0" tabindex="0"
+        style="position: absolute; inset: 0px; width: 981.6px; height: 729.6px;"><flt-glass-pane></flt-glass-pane><flt-text-editing-host></flt-text-editing-host><flt-semantics-host
+            style="position: absolute; transform-origin: 0px 0px 0px; transform: scale(0.8);"></flt-semantics-host>
+        <style id="flt-text-editing-stylesheet">
+            flutter-view flt-scene-host {
+                font: normal normal 14px sans-serif;
+            }
+
+            flutter-view flt-semantics input[type=range] {
+                appearance: none;
+                -webkit-appearance: none;
+                width: 100%;
+                position: absolute;
+                border: none;
+                top: 0;
+                right: 0;
+                bottom: 0;
+                left: 0;
+            }
+
+            flutter-view input::selection {
+                background-color: transparent;
+            }
+
+            flutter-view textarea::selection {
+                background-color: transparent;
+            }
+
+            flutter-view flt-semantics input,
+            flutter-view flt-semantics textarea,
+            flutter-view flt-semantics [contentEditable="true"] {
+                caret-color: transparent;
+            }
+
+            flutter-view .flt-text-editing::placeholder {
+                opacity: 0;
+            }
+
+            flutter-view:focus {
+                outline: none;
+            }
+
+            flutter-view .transparentTextEditing:-webkit-autofill,
+            flutter-view .transparentTextEditing:-webkit-autofill:hover,
+            flutter-view .transparentTextEditing:-webkit-autofill:focus,
+            flutter-view .transparentTextEditing:-webkit-autofill:active {
+                opacity: 0 !important;
+            }
+        </style>
+    </flutter-view>
+</body>
+
+</html>
